@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// User-facing theme preference. Distinct from Flutter's [ThemeMode] so the
 /// domain layer has no Flutter dependency — mapped at the presentation

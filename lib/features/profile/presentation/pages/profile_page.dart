@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../../app/theme/app_spacing.dart';
 import '../../../../core/widgets/error_widget.dart';
@@ -36,11 +36,14 @@ class ProfilePage extends ConsumerWidget {
     );
   }
 
-  Widget _buildBody(BuildContext context, ProfileState state, ProfileViewModel viewModel) {
+  Widget _buildBody(
+      BuildContext context, ProfileState state, ProfileViewModel viewModel) {
     if (state.hasError) {
       return ListView(
         padding: const EdgeInsets.all(AppSpacing.md),
-        children: [AppErrorWidget(message: state.errorMessage!, onRetry: viewModel.load)],
+        children: [
+          AppErrorWidget(message: state.errorMessage!, onRetry: viewModel.load)
+        ],
       );
     }
 

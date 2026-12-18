@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Palette de couleurs "Dark Minimal" (noir & blanc) reprenant exactement
 /// les tokens des maquettes HTML fournies par l'équipe.

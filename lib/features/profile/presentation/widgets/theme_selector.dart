@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../../app/theme/app_typography.dart';
 import '../../../../core/widgets/app_card.dart';
 import '../../domain/entities/profile.dart';
@@ -24,15 +24,19 @@ class ThemeSelector extends StatelessWidget {
         children: [
           Text('Apparence', style: AppTypography.title),
           const SizedBox(height: 8),
-          _option(context, AppThemePreference.light, Icons.wb_sunny_outlined, 'Mode clair'),
-          _option(context, AppThemePreference.dark, Icons.nightlight_outlined, 'Mode sombre'),
-          _option(context, AppThemePreference.system, Icons.smartphone_outlined, 'Mode système'),
+          _option(context, AppThemePreference.light, Icons.wb_sunny_outlined,
+              'Mode clair'),
+          _option(context, AppThemePreference.dark, Icons.nightlight_outlined,
+              'Mode sombre'),
+          _option(context, AppThemePreference.system, Icons.smartphone_outlined,
+              'Mode système'),
         ],
       ),
     );
   }
 
-  Widget _option(BuildContext context, AppThemePreference value, IconData icon, String label) {
+  Widget _option(BuildContext context, AppThemePreference value, IconData icon,
+      String label) {
     final isSelected = selected == value;
     return RadioListTile<AppThemePreference>(
       value: value,

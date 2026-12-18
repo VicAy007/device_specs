@@ -1,5 +1,4 @@
-import 'dart:ui';
-import 'package:flutter/material.dart';
+import 'dart:ui';import 'package:material_ui/material_ui.dart';
 import '../../../../app/theme/app_colors.dart';
 
 /// En-tête fixe de la page Dashboard : logo + titre à gauche, avatar de

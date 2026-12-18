@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../features/profile/presentation/view_models/theme_view_model.dart';
 import '../features/system_info/presentation/pages/system_info_page.dart';
@@ -55,7 +55,11 @@ class _DevPreviewTabsState extends State<_DevPreviewTabs> {
 
   @override
   Widget build(BuildContext context) {
-    final pages = [const DashboardPage(), const SystemInfoPage(), const ProfilePage()];
+    final pages = [
+      const DashboardPage(),
+      const SystemInfoPage(),
+      const ProfilePage()
+    ];
     return Scaffold(
       body: pages[_index],
       bottomNavigationBar: NavigationBar(
